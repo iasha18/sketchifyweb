@@ -1,0 +1,29 @@
+name: sketchifyweb
+description: A Flutter web project for Sketchifyweb
+publish_to: 'none' # remove this line if you want to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # library tambahan
+  provider: ^6.0.5
+  flutter_staggered_grid_view: ^0.6.2
+  cached_network_image: ^3.2.3
+  google_fonts: ^4.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
